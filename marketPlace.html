@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>market Place</title>
+    <style>
+        header {
+            display: flex;
+            height: 50px;
+            background-color: #eee;
+        }
+
+        header h1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            margin: 0;
+            padding: 0 20px;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 20px;
+        }
+        .banner {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .banner img {
+            max-width: 100%;
+            height: auto;
+        }
+        .content {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 20px;
+        }
+        .content img {
+            width: 100%;
+            height: auto;
+        }
+        footer {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 50px;
+            background-color: #eee;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Market Place</h1>
+    </header>
+    <div class="container">
+        <div class="banner">
+            <img src="banner.avif" alt="Market Place Banner" >
+        </div>
+        <div class="content">
+            <img src="shirt1.webp" alt="">
+            <img src="shirt2.jpg" alt="">
+            <img src="shirt3.webp" alt="">
+            <img src="shirt4.jpg" alt="">
+            <img src="shirt5.jpg" alt="">
+        </div>
+    </div>
+    <footer>
+        <p>copyright</p>
+    </footer>
+</body>
+</html>

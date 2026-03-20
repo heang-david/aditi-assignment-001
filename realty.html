@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>realty</title>
+    <style>
+        header {
+            display: flex;
+            height: 50px;
+            background-color: #eee;
+        }
+        header h1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            margin: 0;
+            padding: 0 20px;
+        }
+        main {
+            display: flex;
+            background-color: red;
+            height: 400px;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 200%;
+            margin: 20px 0;
+        }
+        .main-grid {
+            display: grid;
+            grid-template-columns: 1fr 4fr;
+            gap: 10px;
+            background-color: #eee;
+            padding: 10px;
+        }
+        .main-grid > div {
+            background-color: #ccc;
+            padding: 20px;
+            font-size: 150%;
+        }
+        .sub-grid-2 {
+            display: grid;
+            grid-template-rows: 1fr 1fr;
+            gap: 10px;
+        }
+        .sub-grid-2 > div {
+            background-color: #aaa;
+            padding: 20px;
+            font-size: 150%;
+        }
+        .column {
+            display: grid;
+            grid-template-rows: 1fr 1fr;
+            gap: 10px;
+        }
+        .column > div {
+            background-color: #888;
+            padding: 20px;
+            font-size: 150%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>realty</h1>
+    </header>
+    <main>
+        P
+    </main>
+    <div class="main-grid">
+        <div class="sub-grid-1">
+            item1
+        </div>
+        <div class="sub-grid-2">
+            <div>item2</div>
+            <div class="column">
+                <div>item3</div>
+                <div>item3</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

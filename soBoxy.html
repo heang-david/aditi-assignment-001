@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>So Boxy</title>
+</head>
+<style>
+    header {
+        display: flex;
+        height: 50px;
+        background-color: #eee;
+    }
+
+    header h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        margin: 0;
+        padding: 0 20px;
+    }
+    .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        padding: 10px;
+    }
+    .grid > div {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #big-box {
+        background-color: #ccc;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 200px;
+        font-size: 1.2em;
+    }
+    #medium-box {
+        background-color: #aaa;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100px;
+        font-size: 1.2em;
+    }
+    .small-box-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+    #small-box {
+        background-color: #888;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 50px;
+        font-size: 1.2em;
+    }
+    .long-box {
+        background-color: aqua;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 50px;
+        font-size: 1.2em;
+        margin: 10px;
+    }
+
+    .horizontal-scroll {
+        display: flex;
+        overflow-x: auto;
+        padding: 20px;
+        scrollbar-width: none;
+    }
+    .scroll-item {
+        min-width: 200px;
+        height: 100px;
+        background-color: #ccc;
+        margin-right: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 1.2em;
+    }
+    footer {
+        text-align: center;
+        padding: 10px;
+        background-color: #2eef48;
+    }
+</style>
+<body>
+    <header>
+        <h1>So Boxy</h1>
+    </header>
+    <main>
+        <div class="grid">
+            <div id="big-box">
+                bigbox
+            </div>
+            <div>
+                <div id="medium-box">
+                    medium box
+                </div>
+                <div class="small-box-container">
+                    <div id="small-box">
+                        small box
+                    </div>
+                    <div id="small-box">
+                        smallbox
+                    </div>
+                </div>                
+            </div>
+        </div>
+
+        <div class="long-box"> Long box</div>
+
+        <div class="horizontal-scroll">
+        <div class="scroll-item">Item 1</div>
+        <div class="scroll-item">Item 2</div>
+        <div class="scroll-item">Item 3</div>
+        <div class="scroll-item">Item 4</div>
+        <div class="scroll-item">Item 5</div>
+        <div class="scroll-item">Item 1</div>
+        <div class="scroll-item">Item 2</div>
+        <div class="scroll-item">Item 3</div>
+        <div class="scroll-item">Item 4</div>
+        <div class="scroll-item">Item 5</div>
+    </div>
+    </main>
+    <footer>
+        copy heang david
+    </footer>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banner Home</title>
+    <style>
+        header {
+            display: flex;
+            height: 50px;
+            background-color: #eee;
+        }
+
+        header h1 {
+            display: flex;
+            justify-content: start;
+            align-items: center;
+            width: 70%;
+            margin: 0;
+            padding: 0 20px;
+        }
+
+        header ul {
+            width: 30%;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            list-style: none;
+            margin: 0;
+            padding: 0 20px;
+        }
+
+        header ul li {
+            padding: 0 20px;
+            font-size: 1.4em;
+        }
+
+        .landing-page {
+            text-align: center;
+            height: 100%;
+        }
+        main {
+            display: grid;
+            grid-template-columns: 70% 1fr;
+            gap: 20px;
+            padding: 20px;
+            background-color: #eee;
+            justify-content: center;
+            align-items: center;
+        }
+        main .grid-1 {
+            background-color: aqua;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5em;
+            height: 200px;
+        }
+        main .grid-2 {
+            background-color: lightcoral;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            justify-content: center;
+            align-items: center;
+            height: 200px;
+        }
+        main .grid-2 .sub-grid {
+            display: grid;
+            grid-template-columns: 0.5fr 1fr 0.5fr;
+            gap: 10px;
+            width: 100%;
+        }
+        main .grid-2 .sub-grid p {
+            background-color: white;
+            padding: 10px;
+            text-align: center;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Banner home</h1>
+        <ul>
+            <li><a href="#">home</a></li>
+            <li><a href="#">about</a></li>
+            <li><a href="#">contact</a></li>
+        </ul>
+    </header>
+    <div class="landing-page">
+        <h2>Orbit Home</h2>
+        <img src="./home.png" alt="">
+    </div>
+    <main>
+        <div class="grid-1">
+            grid 1
+        </div>
+        <div class="grid-2">
+            <div class="sub-grid">
+                <p>item 1</p>
+                <p>item 2</p>
+                <p>item 3</p>
+            </div>
+            <div class="sub-grid">
+                <p>item 1</p>
+                <p>item 2</p>
+                <p>item 3</p>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+    <style>
+        header {
+            background-color: #eee;
+            text-align: center;
+        }
+        .container {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+        }
+        main {
+            background-color: #eee;
+            padding: 20px;
+        }
+        form {
+            border-radius: 5px;
+            padding: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+        button {
+            width: 100%;
+            height: 40px;
+            background-color: green;
+            color: white;
+            border-radius: 5px;
+            
+        }
+        aside {
+            background-color: #eee;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Contact</h1>
+    </header>
+    <div class="container">
+        <main>
+            <h2>Contact us</h2>
+                <form action="#">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message"></textarea>
+                    <button type="submit">Submit</button>
+                </form>
+        </main>
+        <aside>
+            <h2>where to find us</h2>
+            <p>123 123 123 123 123</p>
+            <p>call us: <a href="tel:123-456-7890">123-456-7890</a></p>
+        </aside>
+    </div>
+</body>
+</html>

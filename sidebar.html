@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sidebar</title>
+    <style>
+        header {
+            display: flex;
+            height: 50px;
+            background-color: #eee;
+        }
+
+        header h1 {
+            display: flex;
+            justify-content: start;
+            align-items: center;
+            width: 70%;
+            margin: 0;
+            padding: 0 20px;
+        }
+
+        header ul {
+            width: 30%;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            list-style: none;
+            margin: 0;
+            padding: 0 20px;
+        }
+
+        header ul li {
+            padding: 0 20px;
+            font-size: 1.4em;
+        }
+
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr 3fr;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        aside {
+            display: grid;
+            grid-template-rows: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .about,
+        .contact {
+            background-color: aqua;
+            padding: 20px;
+            font-size: 1.2em;
+        }
+        main {
+            background-color: gray;
+            color: white;
+            padding: 20px;
+            
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>siderbar</h1>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </header>
+    <div class="main-content">
+        <aside>
+            <div class="about">
+                <p>this is about section</p>
+                <p>this is about section</p>
+                <p>this is about section</p>
+                <p>this is about section</p>
+                <p>this is about section</p>
+            </div>
+            <div class="contact">
+                <p>this is contact section</p>
+            </div>
+        </aside>
+        <main>
+            <h2>main content</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua.</p>
+            <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                consequat.</p>
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+            </p>
+            <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est
+                laborum.</p>
+        </main>
+    </div>
+</body>
+
+</html>
